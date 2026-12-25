@@ -1,6 +1,6 @@
 # eggnostic-alpha
 
-**eggnostic-alpha** is a client-side Forge 1.12.2 mod and companion Android app that replaces desktop MCEF/Chromium with an Android `WebView` streamed over a local loopback TCP bridge. It allows **WebDisplays** to load and run on Android Minecraft launchers such as **PojavLauncher** and **Zalith Launcher 2** without desktop native libraries.
+**eggnostic-alpha** is a client-side Forge 1.12.2 mod and companion Android app that replaces desktop MCEF/Chromium with an Android `WebView` streamed over a local loopback TCP bridge. It allows **WebDisplays** to load and run on Android Minecraft launchers such as **Zalith Launcher 2** without desktop native libraries.
 
 ---
 
@@ -28,14 +28,14 @@ Instead of embedding desktop Chromium inside the JVM, Eggnostic splits rendering
 ```
 
 1. **Mod (`eggnostic-alpha`)**: Runs a loopback TCP `ServerSocket` on `127.0.0.1:17865` and implements the `net.montoyo.mcef.api` interfaces plus a dummy `mcef` mod entry to satisfy WebDisplays' dependency check.
-2. **Companion App (`eggnostic-companion.apk`)**: Connects as a TCP client, executes browser control opcodes (create, navigate, resize, JS, mouse, keyboard), and streams captured RGBA frames back to the mod over opcode `100`.
+2. **Companion App (`eggnostic.apk`)**: Connects as a TCP client, executes browser control opcodes (create, navigate, resize, JS, mouse, keyboard), and streams captured RGBA frames back to the mod over opcode `100`.
 
 ---
 
 ## Installation
 
-1. Download the pre-built `eggnostic-alpha-0.1.0-alpha.jar` and `eggnostic-companion.apk` from the **Releases** page.
-2. Install `eggnostic-companion.apk` on your Android device.
+1. Download the pre-built `eggnostic-alpha-0.1.0-alpha.jar` and `eggnostic.apk` from the **Releases** page.
+2. Install `eggnostic.apk` on your Android device.
 3. Place `eggnostic-alpha-0.1.0-alpha.jar` and **WebDisplays (1.12.2)** into your launcher's `mods/` folder.
    * **Do not** install the desktop version of MCEF alongside it.
 4. Launch `eggnostic-companion` and start Minecraft 1.12.2 via PojavLauncher or Zalith Launcher 2.
