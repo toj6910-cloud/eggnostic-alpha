@@ -42,6 +42,4 @@ Instead of embedding desktop Chromium inside the JVM, Eggnostic splits rendering
 
 ---
 
-## Credits
-
-* Inspired by **MCEF** and **WebDisplays** by `montoyo`.
+* Inspired by **MCEF**
